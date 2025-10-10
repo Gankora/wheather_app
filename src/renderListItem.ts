@@ -36,6 +36,7 @@ function renderListItem() {
     listItem.append(renderedItem);
   });
 
+  body.style.backgroundImage = `url(${data[0].background})`;
   const input = document.createElement("input");
   input.type = "range";
   input.className = "volume-control";
